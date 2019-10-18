@@ -6,4 +6,4 @@ List all instances across all regions:
 
 List all IP adresses across all regions:
 
- for region in `aws ec2 describe-regions --region us-east-1 --output text | cut -d . -f2`;  do      echo -e "\nListing Instances in region:'$region'...";       aws ec2 describe-addresses --region $region;  done
+ for region in `aws ec2 describe-regions --region us-east-1 --output text | cut -d . -f2`;  do      echo -e "\nListing IPs  in region:'$region'...";       aws ec2 describe-addresses --region $region;  done
